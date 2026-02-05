@@ -1,0 +1,59 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+main{
+    display: grid;
+    grid-template-columns:1fr;
+    
+    grid-area: 
+    'h h'
+    'n n'
+    'as as'
+    'ar ar'
+    'f f';
+}
+
+header{
+    display: h;
+}
+nav{
+    display: n;
+    background-color: black;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+nav ul{
+    display: grid;
+    grid-template-columns: 150px 150px 150px 150px;
+    justify-content: center;
+    list-style: none;
+    text-align: center;
+}
+
+
+aside{
+    display: as;
+}
+
+article{
+    display: ar;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    
+}
+
+.cikk:nth-child(3){
+    order: -1;
+    
+}
+
+footer{
+    display: f;
+}
